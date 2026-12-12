@@ -4,15 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Carlos Sandoval — Software Engineer & Cybersecurity</title>
-<meta name="description" content="Carlos Sandoval — Computer Science student at Colorado School of Mines, Cybersecurity Certificate. Security engineering, automation, and full-stack projects.">
+<meta name="description" content="Carlos Sandoval — Computer Science student at Colorado School of Mines, Cybersecurity Certificate. AI agents, security engineering, automation, and full-stack projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<div class="noise"></div>
 
 <header class="nav" id="nav">
   <div class="nav-inner">
@@ -41,7 +39,7 @@
         <h1>Carlos Sandoval</h1>
         <p class="hero-role">Computer Science Student · Cybersecurity Certificate<br>Colorado School of Mines — expected May 2027</p>
         <p class="hero-blurb">
-          I build security tooling, automation pipelines, and full-stack projects — most recently as a
+          I build AI agent systems, security tooling, and full-stack projects — most recently as a
           Security Engineer Intern at Spectrum, where I shipped a compliance-auditing backend and a
           budget-forecasting dashboard used by company leadership.
         </p>
@@ -59,7 +57,7 @@
   </section>
 
   <section class="section" id="about">
-    <h2 class="section-title"><span class="tag">01</span> About</h2>
+    <h2 class="section-title">About</h2>
     <div class="section-body">
       <p>
         I'm a Computer Science student at Colorado School of Mines pursuing a Cybersecurity Certificate,
@@ -76,7 +74,7 @@
   </section>
 
   <section class="section" id="press">
-    <h2 class="section-title"><span class="tag">02</span> Featured In</h2>
+    <h2 class="section-title">Featured In</h2>
     <div class="press-grid">
       <a class="press-card" href="https://corporate.charter.com/newsroom/spectrum-scholars-prepares-students-for-success-beyond-the-classroom" target="_blank" rel="noopener">
         <span class="press-outlet">Charter Communications Newsroom</span>
@@ -94,7 +92,7 @@
   </section>
 
   <section class="section" id="experience">
-    <h2 class="section-title"><span class="tag">03</span> Experience</h2>
+    <h2 class="section-title">Experience</h2>
     <div class="timeline">
 
       <article class="entry">
@@ -157,8 +155,41 @@
   </section>
 
   <section class="section" id="projects">
-    <h2 class="section-title"><span class="tag">04</span> Projects</h2>
+    <h2 class="section-title">Projects</h2>
     <div class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h3>Automated Short-Form Video Content Pipeline</h3>
+          <span class="pill">Personal project</span>
+        </div>
+        <p>An autonomous, self-improving pipeline that drafts, narrates, renders, and publishes short-form YouTube video with no manual day-to-day intervention. An orchestrator coordinates five agents working in parallel: research, analytics, voice and story, video editing, and video uploading. A closed-loop analytics system found and removed an underperforming footage source behind a nearly 9x view-count gap. Scaled to 70+ published videos across 20+ content pieces.</p>
+        <div class="stack">
+          <span>Python</span><span>Claude Code</span><span>FFmpeg</span><span>YouTube Data API</span><span>YouTube Analytics API</span>
+        </div>
+        <a class="card-link" href="https://www.youtube.com/@RedsNarrator" target="_blank" rel="noopener">View Channel &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Autonomous Trading Research Agent</h3>
+          <span class="pill">Personal project</span>
+        </div>
+        <p>An autonomous agent that researches market, economic, and political conditions and places real equity trades on a live brokerage account daily. A deterministic Python orchestrator with 90 unit tests verifies every run before it commits. Hypotheses are judged by Welch's t-test over 180+ logged decisions scored against SPY and equal-weight RSP, and a monthly retrospective reviews the agent's own reasoning.</p>
+        <div class="stack">
+          <span>Python</span><span>Claude Code</span><span>Robinhood API</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>AI Bid Analyzer</h3>
+          <span class="pill">In progress — Field Session</span>
+        </div>
+        <p>A 4-person team project with Infinity Technology Systems: a pipeline that ingests messy construction bid packages — PDFs, spreadsheets, drawings — and applies an LLM layer to score bid/no-bid recommendations against real client criteria.</p>
+        <div class="stack">
+          <span>Python</span><span>LLM</span>
+        </div>
+      </article>
 
       <article class="card">
         <div class="card-head">
@@ -184,40 +215,6 @@
 
       <article class="card">
         <div class="card-head">
-          <h3>AI Bid Analyzer</h3>
-          <span class="pill">In progress — Field Session</span>
-        </div>
-        <p>A 4-person team project with Infinity Technology Systems: a pipeline that ingests messy construction bid packages — PDFs, spreadsheets, drawings — and applies an LLM layer to score bid/no-bid recommendations against real client criteria.</p>
-        <div class="stack">
-          <span>Python</span><span>LLM</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h3>Autonomous Trading Research Agent</h3>
-          <span class="pill">Personal project</span>
-        </div>
-        <p>An autonomous agent that researches market, economic, and political conditions and places real equity trades on a live brokerage account daily, with risk-management rules for real regulatory constraints and a weekly retrospective loop that reviews and corrects its own reasoning.</p>
-        <div class="stack">
-          <span>Python</span><span>Claude Code</span><span>Robinhood API</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h3>Automated Short-Form Video Content Pipeline</h3>
-          <span class="pill">Personal project</span>
-        </div>
-        <p>An autonomous, self-improving pipeline that drafts, narrates, renders, and publishes short-form YouTube video with no manual intervention, using a closed-loop analytics system to cut underperforming content and formats. Scaled to 70+ published videos across 20+ content pieces.</p>
-        <div class="stack">
-          <span>Python</span><span>Claude Code</span><span>FFmpeg</span><span>YouTube Data API</span><span>YouTube Analytics API</span>
-        </div>
-        <a class="card-link" href="https://www.youtube.com/@RedsNarrator" target="_blank" rel="noopener">View Channel &rarr;</a>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
           <h3>De-Bug</h3>
           <span class="pill">1st Place — CSM Hackathon, Game Dev</span>
         </div>
@@ -238,17 +235,22 @@
           <span>Java</span><span>Swing</span><span>JUnit</span>
         </div>
       </article>
-
-    </div>
+</div>
   </section>
 
   <section class="section" id="skills">
-    <h2 class="section-title"><span class="tag">05</span> Skills</h2>
+    <h2 class="section-title">Skills</h2>
     <div class="skills-grid">
       <div class="skills-group">
         <h3>Languages</h3>
         <div class="stack">
           <span>Python</span><span>Java</span><span>C++</span><span>C</span><span>SQL</span><span>JavaScript</span>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h3>AI &amp; Agents</h3>
+        <div class="stack">
+          <span>Claude Code</span><span>Multi-agent orchestration</span><span>LLM-based pipelines</span>
         </div>
       </div>
       <div class="skills-group">
@@ -266,7 +268,7 @@
       <div class="skills-group">
         <h3>Tools</h3>
         <div class="stack">
-          <span>GitHub</span><span>JUnit</span><span>LaTeX</span><span>Claude Code</span><span>Microsoft Office</span><span>Jira</span>
+          <span>GitHub</span><span>JUnit</span><span>LaTeX</span><span>Microsoft Office</span><span>Jira</span>
         </div>
       </div>
       <div class="skills-group">
@@ -279,7 +281,7 @@
   </section>
 
   <section class="section" id="organizations">
-    <h2 class="section-title"><span class="tag">06</span> Organizations</h2>
+    <h2 class="section-title">Organizations</h2>
     <div class="timeline">
       <article class="entry">
         <div class="entry-head">
@@ -299,7 +301,7 @@
   </section>
 
   <section class="section" id="education">
-    <h2 class="section-title"><span class="tag">07</span> Education</h2>
+    <h2 class="section-title">Education</h2>
     <div class="timeline">
       <article class="entry">
         <div class="entry-head">
