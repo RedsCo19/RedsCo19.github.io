@@ -34,10 +34,7 @@
 
   <section class="hero" id="top">
     <div class="hero-text">
-      <div class="hero-id">
-        <img class="avatar" src="assets/headshot.webp" alt="Portrait of Carlos Sandoval">
-        <p class="eyebrow">Denver, CO &amp; El Paso, TX</p>
-      </div>
+      <p class="eyebrow">Denver, CO &amp; El Paso, TX</p>
       <h1>Carlos Sandoval</h1>
       <p class="hero-role">Software engineer building AI agents and security tooling</p>
       <p class="hero-school">Colorado School of Mines · Cybersecurity Certificate · May 2027</p>
@@ -51,9 +48,12 @@
         <a class="btn btn-ghost" href="https://github.com/RedsCo19" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
+    <img class="portrait" src="assets/headshot.webp" alt="Portrait of Carlos Sandoval">
+  </section>
 
-    <div class="about" id="about">
-      <h2>About</h2>
+  <section class="section about-section" id="about">
+    <h2>About</h2>
+    <div class="about">
         <p>
           I'm a Computer Science student at Colorado School of Mines pursuing a Cybersecurity Certificate,
           graduating May 2027 with a 3.98 GPA and Dean's List honors. I'm drawn to problems where security,
@@ -66,25 +66,7 @@
           Society of Hispanic Professional Engineers, and I'm fluent in Spanish.
         </p>
     </div>
-
-    <div class="panel" aria-label="Video pipeline: an orchestrator coordinating five agents in parallel">
-      <div class="panel-head"><span>video-pipeline</span><span>five agents, in parallel</span></div>
-      <div class="orch"><strong>orchestrator</strong></div>
-      <ul class="agents">
-        <li><span class="dot"></span>research</li>
-        <li><span class="dot"></span>analytics</li>
-        <li><span class="dot"></span>voice and story</li>
-        <li><span class="dot"></span>video editing</li>
-        <li><span class="dot"></span>video uploading</li>
-      </ul>
-      <div class="panel-foot">
-        <span>70+ videos published</span>
-        <span>20+ content pieces</span>
-        <a href="https://www.youtube.com/@RedsNarrator" target="_blank" rel="noopener">View channel &rarr;</a>
-      </div>
-    </div>
   </section>
-
 
   <section class="section" id="press">
     <h2>Featured in</h2>
@@ -165,36 +147,45 @@
 
   <section class="section" id="projects">
     <h2>Projects</h2>
-
-    <div class="featured">
-      <article class="feature">
-        <p class="meta">Personal project · AI agents</p>
-        <h3>Automated Short-Form Video Content Pipeline</h3>
-        <p>An autonomous, self-improving pipeline that drafts, narrates, renders, and publishes short-form YouTube video with no manual day-to-day intervention. An orchestrator coordinates five agents working in parallel: research, analytics, voice and story, video editing, and video uploading. A closed-loop analytics system found and removed an underperforming footage source behind a nearly 9x view-count gap. Scaled to 70+ published videos across 20+ content pieces.</p>
-        <div class="stack">
-          <span>Python</span><span>Claude Code</span><span>FFmpeg</span><span>YouTube Data API</span><span>YouTube Analytics API</span>
-        </div>
-        <a class="link" href="https://www.youtube.com/@RedsNarrator" target="_blank" rel="noopener">View channel &rarr;</a>
-      </article>
-
-      <article class="feature">
-        <p class="meta">Personal project · AI agents</p>
-        <h3>Autonomous Trading Research Agent</h3>
-        <p>An autonomous agent that researches market, economic, and political conditions and places real equity trades on a live brokerage account daily. A deterministic Python orchestrator with 90 unit tests verifies every run before it commits. Hypotheses are judged by Welch's t-test over 180+ logged decisions scored against SPY and equal-weight RSP, and a monthly retrospective reviews the agent's own reasoning.</p>
-        <div class="stack">
-          <span>Python</span><span>Claude Code</span><span>Robinhood API</span>
-        </div>
-      </article>
-    </div>
-
     <div class="project-list">
 
+      <article class="project project-lead">
+        <p class="meta">Personal project<br>AI agents</p>
+        <div class="project-body">
+          <div>
+            <h3>Automated Short-Form Video Content Pipeline</h3>
+            <p>An autonomous, self-improving pipeline that drafts, narrates, renders, and publishes short-form YouTube video with no manual day-to-day intervention. An orchestrator coordinates five agents working in parallel: research, analytics, voice and story, video editing, and video uploading. A closed-loop analytics system found and removed an underperforming footage source behind a nearly 9x view-count gap. Scaled to 70+ published videos across 20+ content pieces.</p>
+            <div class="stack"><span>Python</span><span>Claude Code</span><span>FFmpeg</span><span>YouTube Data API</span><span>YouTube Analytics API</span></div>
+            <a class="link" href="https://www.youtube.com/@RedsNarrator" target="_blank" rel="noopener">View channel &rarr;</a>
+          </div>
+          <aside class="readout" aria-label="An orchestrator coordinating five agents in parallel">
+            <p class="readout-title">orchestrator</p>
+            <ul class="agents">
+              <li><span class="dot"></span>research</li>
+              <li><span class="dot"></span>analytics</li>
+              <li><span class="dot"></span>voice and story</li>
+              <li><span class="dot"></span>video editing</li>
+              <li><span class="dot"></span>video uploading</li>
+            </ul>
+          </aside>
+        </div>
+      </article>
+
+      <article class="project project-lead">
+        <p class="meta">Personal project<br>AI agents</p>
+        <div>
+          <h3>Autonomous Trading Research Agent</h3>
+          <p>An autonomous agent that researches market, economic, and political conditions and places real equity trades on a live brokerage account daily, within risk rules built around Pattern Day Trader and good-faith-violation constraints. Hypotheses are judged by Welch's t-test over 180+ logged decisions scored against SPY and equal-weight RSP, and a monthly retrospective reviews the agent's own reasoning.</p>
+          <div class="stack"><span>Python</span><span>Claude Code</span><span>Robinhood API</span></div>
+        </div>
+      </article>
+
       <article class="project">
-        <p class="meta">In progress — Field Session</p>
+        <p class="meta">Field Session<br>Fall 2026</p>
         <div>
           <h3>AI Bid Analyzer</h3>
-          <p>A 4-person team project with Infinity Technology Systems: a pipeline that ingests messy construction bid packages — PDFs, spreadsheets, drawings — and applies an LLM layer to score bid/no-bid recommendations against real client criteria.</p>
-          <div class="stack"><span>Python</span><span>LLM</span></div>
+          <p>A 4-person team project that cuts the time estimators spend triaging a construction bid package from hours to minutes. Files from an uploaded ZIP are routed by type to six readers that run in parallel and write one shared format into PostgreSQL. The Claude API reads only the relevant blueprint sheets, found from title blocks, and every fact it returns must carry a verbatim quote that code checks against the page. A weighted rubric scores fit and effort into a tier with page citations, and an estimator makes the call. Deployed on Azure App Service with Microsoft sign-in and 470+ automated tests in CI.</p>
+          <div class="stack"><span>Python</span><span>PostgreSQL</span><span>Claude API</span><span>Azure App Service</span><span>PyMuPDF</span><span>pandas</span></div>
         </div>
       </article>
 
