@@ -1,14 +1,19 @@
-const navToggle = document.getElementById("navToggle");
-const navLinks = document.getElementById("navLinks");
+// Highlight the table-of-contents link for the section currently in view.
+const links = [...document.querySelectorAll(".toc a")];
+const byId = new Map(links.map((a) => [a.getAttribute("href").slice(1), a]));
 
-navToggle.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  navToggle.setAttribute("aria-expanded", String(open));
-});
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      links.forEach((a) => a.classList.remove("active"));
+      byId.get(entry.target.id)?.classList.add("active");
+    });
+  },
+  { rootMargin: "-30% 0px -60% 0px" }
+);
 
-navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    navToggle.setAttribute("aria-expanded", "false");
-  });
+byId.forEach((_, id) => {
+  const section = document.getElementById(id);
+  if (section) observer.observe(section);
 });
