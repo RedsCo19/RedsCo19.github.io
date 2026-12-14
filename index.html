@@ -33,11 +33,11 @@
 
     <dl class="facts">
       <div><dt>School</dt><dd>Colorado School of Mines · May 2027</dd></div>
-      <div><dt>Focus</dt><dd>CS, Cybersecurity Certificate</dd></div>
-      <div><dt>Based in</dt><dd>Denver, CO &amp; El Paso, TX</dd></div>
+      <div><dt>Focus</dt><dd>Computer Science, Cybersecurity Certificate</dd></div>
     </dl>
 
     <nav class="toc" aria-label="Sections">
+      <a href="#looking"><span class="toc-line"></span>Looking for</a>
       <a href="#projects"><span class="toc-line"></span>Projects</a>
       <a href="#about"><span class="toc-line"></span>About</a>
       <a href="#experience"><span class="toc-line"></span>Experience</a>
@@ -65,6 +65,25 @@
       <div><p class="stat-figure">1st</p><p class="stat-label">place, CSM Hackathon game dev</p></div>
     </section>
 
+    <section class="section" id="looking">
+      <h2 class="section-label">Looking for</h2>
+      <p class="looking-lead">Software developer roles where I can build with AI and work close to security. Open to relocating.</p>
+      <ul class="looking">
+        <li>
+          <h3>Software development</h3>
+          <p>Building and shipping real software, from Python backends to the automation pipelines that deliver it to production.</p>
+        </li>
+        <li>
+          <h3>Using AI</h3>
+          <p>Building with AI agents and LLM tools, like the multi-agent pipeline and the AI Bid Analyzer below.</p>
+        </li>
+        <li>
+          <h3>Security</h3>
+          <p>Security-minded engineering: compliance auditing, removing CVEs through automated updates, and a Cybersecurity Certificate.</p>
+        </li>
+      </ul>
+    </section>
+
     <section class="section" id="projects">
       <h2 class="section-label">Projects</h2>
 
@@ -86,7 +105,6 @@
             </ol>
           </div>
           <figcaption class="titleblock">
-            <span class="tb-no">Fig. 01</span>
             <span class="tb-title">One orchestrator, five agents working in parallel</span>
             <span class="tb-val">70+ videos</span>
           </figcaption>
@@ -116,7 +134,6 @@
             <p class="loop">monthly retrospective feeds the next run</p>
           </div>
           <figcaption class="titleblock">
-            <span class="tb-no">Fig. 02</span>
             <span class="tb-title">Every decision is logged, then judged by a test, not a hunch</span>
             <span class="tb-val">180+ decisions</span>
           </figcaption>
@@ -149,18 +166,9 @@
               <i class="wire"></i>
               <span class="node node-key">tier + citations</span>
             </div>
-            <div class="meter">
-              <div class="meter-head">
-                <span>Drawing sheets sent to the Claude API, one real package</span>
-                <span class="meter-num">114 of 354 · $1.62</span>
-              </div>
-              <div class="meter-bar"><span style="width: 32.2%"></span></div>
-            </div>
           </div>
           <figcaption class="titleblock">
-            <span class="tb-no">Fig. 03</span>
             <span class="tb-title">Read only what matters, and prove every fact with a quote</span>
-            <span class="tb-val">470+ tests</span>
           </figcaption>
         </figure>
 
@@ -240,11 +248,10 @@
             <h3>Software Developer 1 <span class="at">Spectrum</span></h3>
             <p class="entry-place">Denver, CO · Remote</p>
             <ul>
-              <li>Automate device software updates over SSH: lock packages that should not change, apply the upgrades, and confirm each device reaches the required version.</li>
-              <li>Each version update removes about 30–50 known CVEs; validate it on a few devices and automate the pipeline so production gets a smooth transition between versions.</li>
-              <li>Test every update and hand it off to the automation pipeline only once the tests pass.</li>
-              <li>Develop a pipeline of Python scripts using Kiro, an AI coding tool, and track work through Jira tickets.</li>
+              <li>Each older software version carries about 30–50 known CVEs; automate device updates over SSH that lock packages that should not change, apply the upgrades, and confirm the required version, removing those CVEs.</li>
+              <li>Production rolls each update out by hand across its devices; validate it on a few devices first and hand it to automation only once tests pass, giving production a smooth transition between versions.</li>
             </ul>
+            <div class="stack entry-stack"><span>Python</span><span>SSH</span><span>Kiro</span><span>Jira</span></div>
           </div>
         </li>
         <li class="entry">
@@ -253,9 +260,9 @@
             <h3>Security Engineer Intern <span class="at">Spectrum</span></h3>
             <p class="entry-place">Denver, CO</p>
             <ul>
-              <li>Built two internal tools spanning security and finance: a Python backend that remotely audits over 300 legacy devices for security-agent compliance, and a budget-forecasting dashboard that replaced a 3-5 business day manual data-consolidation process with one completed in minutes for company leadership.</li>
-              <li>Applied parallelization to the compliance-checking backend, cutting per-device testing runtime from over an hour to minutes, and used MongoDB and SSH to track and test device state at scale.</li>
-              <li>Investigated root causes of device non-compliance using the Linux command line, and presented both projects to engineering and business teams, collaborating across multiple teams beyond the immediate internship group.</li>
+              <li>Checking 300+ legacy devices for required security agents took over an hour per device; built a Python backend that audits them remotely over SSH in parallel, with MongoDB tracking device state, cutting the run to minutes.</li>
+              <li>Budget data took 3-5 business days to consolidate by hand; delivered a forecasting dashboard on AWS Lambda and S3 that does it in minutes for company leadership.</li>
+              <li>Devices were failing compliance for unclear reasons; traced root causes through logs and the Linux command line, then presented both projects to engineering and business teams beyond the internship group.</li>
             </ul>
           </div>
         </li>
@@ -265,7 +272,7 @@
             <h3>Data Structures and Algorithms TA <span class="at">Colorado School of Mines</span></h3>
             <p class="entry-place">Golden, CO</p>
             <ul>
-              <li>Assist an average of 30 students per semester in understanding concepts they weren't able to grasp during lecture.</li>
+              <li>Some students can't follow Data Structures and Algorithms concepts in lecture; help an average of 30 per semester work through them.</li>
               <li>Grade analysis projects, provide feedback, and explain areas of improvement.</li>
             </ul>
           </div>

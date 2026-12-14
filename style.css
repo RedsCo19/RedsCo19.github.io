@@ -205,6 +205,23 @@ p, ol, ul, dl, dd, figure { margin: 0; }
 
 .case-meta { font-family: var(--mono); font-size: 0.76rem; color: var(--ink-faint); margin-bottom: 8px; }
 
+/* ---------- Looking for ---------- */
+
+.looking-lead { font-size: 1.15rem; line-height: 1.5; margin-bottom: 24px; max-width: 560px; }
+
+.looking {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.looking li { padding-top: 16px; border-top: 2px solid var(--accent); }
+.looking h3 { font-size: 1rem; margin-bottom: 8px; }
+.looking p { font-size: 0.9rem; color: var(--ink-soft); }
+
 /* ---------- Case studies ---------- */
 
 .case { padding-bottom: 56px; margin-bottom: 56px; border-bottom: 1px solid var(--line); }
@@ -375,27 +392,10 @@ p, ol, ul, dl, dd, figure { margin: 0; }
   white-space: nowrap;
 }
 
-.meter { margin-top: 40px; }
-
-.meter-head {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  font-size: 0.8rem;
-  color: var(--ink-soft);
-  margin-bottom: 8px;
-}
-
-.meter-num { font-family: var(--mono); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
-
-.meter-bar { height: 8px; border-radius: 4px; background: var(--raised); overflow: hidden; }
-.meter-bar span { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
-
 /* Title block, like the corner of an engineering drawing */
 
 .titleblock {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  display: flex;
   border-top: 1px solid var(--line-strong);
   font-family: var(--mono);
   font-size: 0.74rem;
@@ -403,8 +403,7 @@ p, ol, ul, dl, dd, figure { margin: 0; }
 
 .titleblock > span { padding: 10px 16px; }
 .titleblock > span + span { border-left: 1px solid var(--line-strong); }
-.tb-no { color: var(--accent-ink); }
-.tb-title { color: var(--ink-soft); }
+.tb-title { flex: 1; color: var(--ink-soft); }
 .tb-val { color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 /* Chips */
@@ -491,6 +490,8 @@ a.link:hover span, .press-item:hover .link span { transform: translateX(3px); }
 .entry li + li { margin-top: 8px; }
 .entry li::marker { color: var(--ink-faint); }
 
+.entry-stack { margin-top: 12px; }
+
 .entry-note { margin-top: 12px; color: var(--ink-soft); font-size: 0.92rem; }
 
 .entry-quiet h3, .entry-quiet ul { opacity: 0.75; }
@@ -570,7 +571,7 @@ a.link:hover span, .press-item:hover .link span { transform: translateX(3px); }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats > div:nth-child(3) { border-left: none; }
   .stats > div:nth-child(n+3) { border-top: 1px solid var(--line); }
-  .minor, .press { grid-template-columns: 1fr; }
+  .minor, .press, .looking { grid-template-columns: 1fr; }
   .entry, .skills > div { grid-template-columns: 1fr; gap: 8px; }
   .sheet { padding: 24px 16px; }
 
@@ -593,7 +594,4 @@ a.link:hover span, .press-item:hover .link span { transform: translateX(3px); }
   .lanes { margin-bottom: 20px; }
   .lanes em { left: 24px; text-align: left; }
 
-  .titleblock { grid-template-columns: auto minmax(0, 1fr); }
-  .tb-val { grid-column: 1 / -1; border-left: none !important; border-top: 1px solid var(--line-strong); }
-  .meter-head { flex-direction: column; gap: 4px; }
 }
